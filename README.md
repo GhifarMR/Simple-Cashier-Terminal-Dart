@@ -1,8 +1,6 @@
 # Simple Cashier
 
 A simple cashier built with **Dart**.  
-The program allows users to input purchased items, quantities, and prices, then automatically calculates subtotals, discounts, and the final total.
-
 ---
 
 ## Features
